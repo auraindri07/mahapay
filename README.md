@@ -10,24 +10,8 @@ Mahapay berjalan sepenuhnya di browser menggunakan data simulasi. Aplikasi ini *
 
 ## Demo 🚀
 
-- **GitHub Pages:** [https://auraindri07.github.io/mahapay/](https://auraindri07.github.io/mahapay/)
-- **Video demo YouTube:** [https://youtu.be/VIDEO_ID](https://youtu.be/VIDEO_ID) *(ganti dengan tautan video setelah diunggah)*
-
-## Screenshot 🖼️
-
-Tambahkan gambar ke folder `screenshots/` dengan nama file berikut.
-
-### Desktop
-
-![Beranda Desktop](screenshots/desktop-beranda.png)
-
-![Riwayat Desktop](screenshots/desktop-riwayat.png)
-
-### Mobile
-
-![Beranda Mobile](screenshots/mobile-beranda.png)
-
-![Pembayaran Mobile](screenshots/mobile-pembayaran.png)
+- **GitHub Pages:** https://github.com/auraindri07/mahapay
+- **Video demo YouTube:** https://youtu.be/SUI_vmxlfGU?is=U-0WiB0EwAwc1IAH
 
 ## Cara Menjalankan
 
